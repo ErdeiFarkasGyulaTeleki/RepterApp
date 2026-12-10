@@ -42,7 +42,7 @@ if (legdragabb != null)
 var legkevUtas = jaratok.MinBy(j => j.UtasokSzama);
 if (legkevUtas != null)
 {
-    Console.WriteLine($"Legkevesebb utas: {legkevUtas.JaratSzam} - {legkevUtas.Celallomas} ({legkevUtas.UtasokSzama} fő)");
+    Console.WriteLine($"Legkevesebb utas: {legkevUtas.JaratSzam} - {legkevUtas.Legitarsasag} ({legkevUtas.UtasokSzama} fő)");
 }
 
 var azonositos = jaratok.First(j => j.JaratSzam == "AF-807");
